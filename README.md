@@ -6,6 +6,10 @@ Proyecto académico de la asignatura Informática Industrial.
 
 ![Horno industrial](Horno.jpg)
 
+## Captura del programa
+
+![Programa de control del horno en funcionamiento](captura.png)
+
 ## Funciones
 
 - **Modo manual:** encendido y apagado del ventilador y de la resistencia desde la interfaz.

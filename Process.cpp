@@ -33,7 +33,7 @@ void process_error(int32 code, const char *suffix) {
 }
 
 void process_init(void) {
-	if (tarjeta_inicializada) return; //Si ya está inicializada, no vuelve a crear las tareas
+	if (tarjeta_inicializada) return; //si ya está inicializada, no vuelve a crear las tareas
 
 	int32 err;
 

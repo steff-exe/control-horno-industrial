@@ -1,0 +1,6 @@
+*.cpp    text working-tree-encoding=WINDOWS-1252 eol=crlf
+*.h      text working-tree-encoding=WINDOWS-1252 eol=crlf
+*.dfm    text eol=crlf linguist-generated
+*.cbproj text eol=crlf linguist-generated
+*.jpg    binary
+*.png    binary
